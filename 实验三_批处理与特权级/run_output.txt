@@ -1,0 +1,32 @@
+[Kernel] Hello, world!
+[kernel] num_app = 4
+[kernel] app_0 [0x80209030, 0x80209ea8)
+[kernel] app_1 [0x80209ea8, 0x8020ad90)
+[kernel] app_2 [0x8020ad90, 0x8020bed8)
+[kernel] app_3 [0x8020bed8, 0x8020cf48)
+[kernel] Loading app_0
+Hello, world!
+system_opcode_insn: Invalid opcode for CSR read/write instruction[kernel] IllegalInstruction in application, core dumped.
+[kernel] Loading app_1
+Into Test store_fault, we will insert an invalid store operation...
+Kernel should kill this application!
+[kernel] PageFault in application, core dumped.
+[kernel] Loading app_2
+3^10000=5079
+3^20000=8202
+3^30000=8824
+3^40000=5750
+3^50000=3824
+3^60000=8516
+3^70000=2510
+3^80000=9379
+3^90000=2621
+3^100000=2749
+Test power OK!
+[kernel] Application exited with code 0
+[kernel] Loading app_3
+This is my own application.
+1 + 2 + ... + 10 = 55
+My application exits normally.
+[kernel] Application exited with code 0
+Panicked at src\batch.rs:72 All applications completed!
